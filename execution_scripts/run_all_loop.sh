@@ -1,5 +1,8 @@
 #!/bin/bash
 
+###
+# The script performs experiments for different hierarchical modes (see comment inline), KBucket refreshing periods and probining periods.
+###
 
 #configure Hierarchical mode -> 0=HKAD 8CL, 1=KAD 8CL, 2=HKAD 12CL
 for HIER in 0 1 2; do
