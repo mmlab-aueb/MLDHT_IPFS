@@ -1,5 +1,11 @@
 #!/bin/bash
 
+###
+# the script performs experiments for diferent seeds (16, 17 or 18), cache sizes (o or 100000) and hierarchical modes (true or false).
+# IMPORTANT: the script parses the results as soon as the experiment is completed and lod is erased.
+###
+
+
 reset && 
 javac $(find src/ -name "*.java") -cp ./src:../PeerNet/bin -d bin && 
 for seed in  16 17 18 ; do 
