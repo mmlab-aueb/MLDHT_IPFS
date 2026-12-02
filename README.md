@@ -2,10 +2,10 @@
 This is an implementation of the Kademlia DHT. It is originally based on the open-source implementation of Kademlia 
 for [PeerSim](http://peersim.sourceforge.net/). The implementation is extended to support hierarchical designs based on the Canon paradigm. 
 
-The full presentation of the protocol design and evaluation is available at:
+The full presentation of the protocol design and evaluation is available at:<br>
 
-[1] Yannis Thomas, at. al. Peer Clustering for the InterPlanetary File System. In Proceedings of the 2nd ACM SIGCOMM Workshop on Future of Internet Routing & Addressing (FIRA '23). Association for Computing Machinery, New York, NY, USA, 8–14. https://doi.org/10.1145/3607504.3609289
-[2] Yannis Thomas, at. al. Reducing the Latency of the InterPlanetary File System with Multi-Level DHTs and Probing. To appear in IEEE Transactions on Network and Service Management (TNSM).
+[1] Yannis Thomas, at. al. Peer Clustering for the InterPlanetary File System. In Proceedings of the 2nd ACM SIGCOMM Workshop on Future of Internet Routing & Addressing (FIRA '23). Association for Computing Machinery, New York, NY, USA, 8–14. https://doi.org/10.1145/3607504.3609289<br>
+[2] Yannis Thomas, at. al. Reducing the Latency of the InterPlanetary File System with Multi-Level DHTs and Probing. To appear in IEEE Transactions on Network and Service Management (TNSM).<br>
 
 
 ## Replicating the experiments of the TNSM paper
