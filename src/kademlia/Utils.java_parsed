@@ -1,0 +1,4 @@
+=====================
+Estimate {avg-hops | number-of-events}
+=====================
+store latency store store DestinationsInter-to-Intra store ratio lookup latency (all) lookup (all) lookup (successfull) Inter-to-Intra lookup ratio lookup (replica) 

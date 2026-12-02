@@ -1,0 +1,12 @@
+# "OTHER" is a special term, which is hardcoded in peerNet
+#%peers	Location
+54 NewYork
+62 Taipei
+70 Shanghai
+76 Seoul
+79 Brasilia
+83 HongKong
+87 Moscow
+#92 UA
+100 OTHER
+
